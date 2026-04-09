@@ -20,6 +20,5 @@ To meet **BCBS 239** standards for data granularity, the dataset includes:
 * **Platform:** Kaggle
 * **Dataset Link:** [Credit Card Customer Attrition Analysis](https://www.kaggle.com/datasets/sakshigoyal7/credit-card-customers)
 * **Reference Code:** [Analysis by JustCasey](https://www.kaggle.com/code/justcasey/credit-card-customer-attrition-analysis)
-
 ## 4. Usage in this Project
 This data is stored in a **Relational Database (SQL)** to simulate a real-world banking environment for **Visa**. It allows us to perform complex joins and queries to identify behavioral patterns that lead to financial loss.
